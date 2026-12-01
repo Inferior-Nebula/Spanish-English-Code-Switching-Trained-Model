@@ -1,0 +1,9 @@
+Actual / Predicted,ambiguous,fw,lang1,lang2,mixed,ne,other,unk
+ambiguous,1,0,23,12,0,0,1,2
+fw,0,1,0,1,0,0,0,0
+lang1,8,0,16512,72,0,72,11,37
+lang2,0,0,132,14731,1,77,4,10
+mixed,0,0,2,4,0,0,0,0
+ne,0,0,102,94,0,611,6,2
+other,0,0,4,0,0,1,7819,6
+unk,0,0,7,7,0,3,2,13

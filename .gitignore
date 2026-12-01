@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+data/raw/
+data/processed/
+
+models/checkpoint-*/
+
+*.log
+.env
+.vscode/
+.idea/
